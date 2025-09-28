@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ChromaDB and vector databases
+chroma_db/
+simple_db/
+*.db
+*.sqlite3
+
+# Models and cache
+models/
+.cache/
+*.model
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Data files (optional - you might want to include sample data)
+data/*.pdf
+data/*.txt
+data/*.docx
+
+# Requirements (keep this)
+!requirements.txt
